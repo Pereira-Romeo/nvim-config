@@ -11,6 +11,7 @@ M.config = {
 }
 
 local block = { open = "/*", close = "*/", prefix = "** ", empty = "**" }
+local make_block = { open = "##", close = "##", prefix = "## ", empty = "##"}
 local line = { prefix = "# ", empty = "#", shebang = true }
 
 local styles = {
@@ -21,7 +22,7 @@ local styles = {
   typescript = block,
   sh = line,
   bash = line,
-  make = line,
+  make = make_block,
   python = line,
 }
 
